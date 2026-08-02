@@ -1,0 +1,30 @@
+.scroll-to-top {
+  position: fixed;
+  bottom: var(--space-3);
+  right: var(--space-3);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--text-on-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+  z-index: 900;
+  transition: transform 0.3s var(--ease), background 0.3s var(--ease);
+}
+
+.scroll-to-top:hover {
+  background: var(--primary-hover);
+  transform: translateY(-4px);
+}
+
+@media (max-width: 600px) {
+  .scroll-to-top {
+    bottom: var(--space-2);
+    right: var(--space-2);
+    width: 42px;
+    height: 42px;
+  }
+}

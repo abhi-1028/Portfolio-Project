@@ -1,0 +1,252 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-3);
+}
+
+section {
+  padding: var(--space-7) 0;
+  position: relative;
+}
+
+/* ---- Subtle, section-specific background accents for depth ---- */
+section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 1;
+}
+
+section > .container {
+  position: relative;
+  z-index: 1;
+}
+
+#about::before {
+  background: radial-gradient(560px circle at 8% 20%, var(--glow-primary), transparent 60%);
+}
+
+#skills::before {
+  background: radial-gradient(700px circle at 90% -5%, var(--glow-accent), transparent 55%),
+    radial-gradient(600px circle at 5% 100%, var(--glow-primary), transparent 55%);
+}
+
+#experience::before {
+  background: radial-gradient(600px circle at 92% 15%, var(--glow-accent), transparent 58%);
+}
+
+#projects::before {
+  background: radial-gradient(650px circle at 50% 0%, var(--glow-violet), transparent 55%);
+}
+
+#services::before {
+  background: radial-gradient(650px circle at 8% 10%, var(--glow-primary), transparent 55%);
+}
+
+#education::before {
+  background: radial-gradient(560px circle at 90% 85%, var(--glow-accent), transparent 55%);
+}
+
+#certifications::before {
+  background: radial-gradient(650px circle at 92% 10%, var(--glow-violet), transparent 55%);
+}
+
+#contact::before {
+  background: radial-gradient(600px circle at 15% 90%, var(--glow-primary), transparent 55%),
+    radial-gradient(500px circle at 85% 10%, var(--glow-violet), transparent 55%);
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: var(--space-5) 0;
+  }
+  .container {
+    padding: 0 var(--space-2);
+  }
+}
+
+/* ---- Premium section eyebrow — pill label with accent dot ---- */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--primary);
+  padding: 6px 14px 6px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--primary-soft);
+  border: 1px solid var(--primary-soft-strong);
+  margin-bottom: var(--space-3);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  flex-shrink: 0;
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: var(--space-5);
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+  position: relative;
+  padding-bottom: var(--space-2);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+}
+
+.section-head--center .section-title::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-title .accent-word {
+  background: linear-gradient(120deg, var(--primary), var(--violet));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-desc {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  letter-spacing: -0.005em;
+}
+
+.section-head--center {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s var(--ease);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #6D5CF0 55%, var(--violet));
+  color: var(--text-on-primary);
+  box-shadow: 0 6px 18px var(--glow-primary);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 26px var(--glow-primary);
+  filter: brightness(1.05);
+}
+
+.btn-outline {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--text-primary);
+  border: 1.5px solid var(--surface-border-strong);
+}
+
+.btn-outline:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-sm {
+  padding: 9px 18px;
+  font-size: 0.85rem;
+}
+
+/* ---- Cards / Glass ---- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+  border-color: var(--primary-soft-strong);
+}
+
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+}
+
+/* ---- Tag / badge ---- */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--primary-soft);
+  color: var(--primary);
+  letter-spacing: -0.01em;
+}
+
+/* ---- Terminal cursor blink, used sparingly ---- */
+.cursor {
+  display: inline-block;
+  width: 3px;
+  height: 1em;
+  background: var(--flag);
+  margin-left: 4px;
+  vertical-align: middle;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

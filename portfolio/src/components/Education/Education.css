@@ -1,0 +1,96 @@
+.edu-timeline {
+  position: relative;
+  max-width: 780px;
+  margin: 0 auto;
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.edu-timeline::before {
+  content: '';
+  position: absolute;
+  left: 23px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(var(--surface-border-strong), var(--surface-border));
+}
+
+.edu-card {
+  position: relative;
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+.edu-card-icon {
+  position: absolute;
+  left: -40px;
+  top: var(--space-4);
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 6px var(--bg);
+}
+
+.edu-card-body {
+  width: 100%;
+}
+
+.edu-duration {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.edu-degree {
+  font-size: 1.2rem;
+  margin: 4px 0 2px;
+}
+
+.edu-institution {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-2);
+}
+
+.edu-achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.edu-achievements li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.edu-achievements li::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .edu-timeline {
+    padding-left: 30px;
+  }
+  .edu-card-icon {
+    left: -30px;
+    width: 32px;
+    height: 32px;
+  }
+}
