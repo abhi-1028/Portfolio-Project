@@ -160,8 +160,8 @@ export const projects = [
       'A responsive personal portfolio website showcasing projects, skills, and achievements with modern animations.',
     tech: ['React', 'CSS', 'JavaScript'],
     image: '/projects/1Project4.jpg',
-    demoLink: '#',
-    githubLink: '#',
+    demoLink: 'https://abhi-portfolio2812.netlify.app/',
+    githubLink: 'https://github.com/abhi-1028/Portfolio-Project.git',
     category: 'UI/UX',
   },
   {
@@ -239,8 +239,6 @@ export const services = [
   },
 ];
 
-// Reverse-chronological order — newest first.
-// NOTE: SSLC/PUC years and marks are placeholders — update with your real details.
 export const education = [
   {
     id: 1,

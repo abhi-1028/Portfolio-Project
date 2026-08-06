@@ -58,7 +58,6 @@ function useTypingEffect(words, typingSpeed = 90, deletingSpeed = 50, pause = 14
   return text;
 }
 
-// Outer ring: 8 icons, evenly spaced. Inner ring: 6 icons, offset for visual interleave.
 const OUTER_RADIUS = 190;
 const INNER_RADIUS = 130;
 
@@ -250,7 +249,6 @@ export default function Hero() {
           <span key={i} className={`particle particle-${i % 4}`} />
         ))}
       </div>
-
       <div className="container hero-inner">
         <motion.div
           className="hero-left"

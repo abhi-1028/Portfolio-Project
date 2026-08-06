@@ -141,7 +141,6 @@
   box-shadow: 0 8px 20px var(--glow-primary);
 }
 
-/* ---- Hero visual: Developer Tech Orbit ---- */
 .hero-right {
   display: flex;
   justify-content: center;
@@ -358,7 +357,7 @@
   .orbit-wrap {
     max-width: 300px;
   }
-  /* Simplify: hide alternating outer-ring cards to reduce clutter on small screens */
+
   .orbit-slot-simplify {
     display: none;
   }

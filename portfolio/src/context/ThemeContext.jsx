@@ -6,7 +6,7 @@ export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(() => {
     const saved = typeof window !== 'undefined' && localStorage.getItem('portfolio-theme-v2');
     if (saved === 'light' || saved === 'dark') return saved;
-    return 'dark'; // dark theme is the default
+    return 'dark'; // Default Theme: Dark
   });
 
   useEffect(() => {

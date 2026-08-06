@@ -1,12 +1,8 @@
-/* =========================================================
-   DESIGN TOKENS
-   Dark theme is the structural default (:root) so there is
-   no flash-of-wrong-theme before hydration; light theme is
-   an explicit override via [data-theme='light'].
-   ========================================================= */
+  /* DESIGN TOKENS
+   Dark theme is the structural default (:root) */
 
 :root {
-  /* ---- Dark theme (default) — Linear/Vercel/Raycast inspired ---- */
+  /* ---- Dark theme (default) ---- */
   --bg: #0B0B14;
   --bg-alt: #0F0F1B;
   --surface: #14141F;
@@ -48,7 +44,7 @@
   --glass-bg: rgba(20, 20, 31, 0.66);
   --glass-border: rgba(255, 255, 255, 0.1);
 
-  /* Layered mesh background — dark theme: bold, clearly-visible color washes */
+  /* Layered mesh background — dark theme: bold */
   --mesh-bg:
     radial-gradient(1100px circle at 8% -15%, rgba(139, 147, 250, 0.34), transparent 52%),
     radial-gradient(900px circle at 100% -5%, rgba(45, 224, 250, 0.24), transparent 50%),
@@ -57,12 +53,10 @@
     radial-gradient(600px circle at 4% 60%, rgba(45, 224, 250, 0.12), transparent 45%),
     linear-gradient(180deg, #0B0B14 0%, #0D0D18 50%, #0A0A12 100%);
 
-  /* Subtle premium dot-grid texture, à la Linear/Vercel */
   --grid-bg: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
   --grid-size: 28px;
 
   color-scheme: dark;
-
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 22px;
@@ -89,7 +83,6 @@
 }
 
 [data-theme='light'] {
-  /* ---- Light theme — visibly-tinted lavender/blue, never plain white ---- */
   --bg: #EEF0FB;
   --bg-alt: #E7E9F8;
   --surface: #FFFFFF;
@@ -131,7 +124,7 @@
   --glass-bg: rgba(255, 255, 255, 0.7);
   --glass-border: rgba(30, 30, 60, 0.08);
 
-  /* Layered mesh background — light theme: clearly visible lavender/blue/cyan washes */
+  /* Layered mesh background — light theme */
   --mesh-bg:
     radial-gradient(1100px circle at 8% -15%, rgba(79, 70, 229, 0.16), transparent 52%),
     radial-gradient(900px circle at 100% -5%, rgba(8, 145, 178, 0.13), transparent 50%),
@@ -225,7 +218,6 @@ ul, ol {
   background: var(--primary);
 }
 
-/* Visible focus state for accessibility */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,

@@ -14,7 +14,6 @@ section {
   position: relative;
 }
 
-/* ---- Subtle, section-specific background accents for depth ---- */
 section::before {
   content: '';
   position: absolute;
@@ -72,7 +71,6 @@ section > .container {
   }
 }
 
-/* ---- Premium section eyebrow — pill label with accent dot ---- */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -194,7 +192,6 @@ section > .container {
   font-size: 0.85rem;
 }
 
-/* ---- Cards / Glass ---- */
 .card {
   background: var(--surface);
   border: 1px solid var(--surface-border);
@@ -215,7 +212,6 @@ section > .container {
   border: 1px solid var(--glass-border);
 }
 
-/* ---- Tag / badge ---- */
 .tag {
   display: inline-flex;
   align-items: center;
@@ -228,7 +224,6 @@ section > .container {
   letter-spacing: -0.01em;
 }
 
-/* ---- Terminal cursor blink, used sparingly ---- */
 .cursor {
   display: inline-block;
   width: 3px;
